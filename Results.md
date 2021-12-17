@@ -1,4 +1,19 @@
-Here is a visual example of usage of the iv4xr-rl-env plugin on the powerplant intrusion scenario, with Thales SIX SE-Star simulation engine as System Under Test.
+Here is a visual example of usage of the iv4xr-rl-env plugin on the power plant intrusion scenario, with Thales SIX SE-Star simulation engine as System Under Test.
+
+In the images below, the intruder controlled by the Agent is represented as the blue point. We can see its path as the blue line.
+The larger red cylinders represent the field of view of the power plant security cameras. The smaller red cylinders represent the field of view
+of the moving guards that patrol outside the power plant.
+
+With this simple scripted scenario, the intruder moves toward a security camera. We can see in the Python RL Agent program logs
+below that the position of the camera become visible in its observation when it is close enough, under the 'fixed_guard' key. 
+
+<img src="https://github.com/iv4xr-project/iv4xr-rl-env/wiki/images/screenshot_1.png" height="300">
+
+<img src="https://github.com/iv4xr-project/iv4xr-rl-env/wiki/images/screenshot_2.png" height="300">
+
+<img src="https://github.com/iv4xr-project/iv4xr-rl-env/wiki/images/screenshot_3.png" height="300">
+
+<img src="https://github.com/iv4xr-project/iv4xr-rl-env/wiki/images/screenshot_4.png" height="300">
 
 ```
 Current state: {'goal': [168.2, -224.11], 'intruder': [17.06271743774414, 395.0323181152344, 0.0], 'guard': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'fixed_guard': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
